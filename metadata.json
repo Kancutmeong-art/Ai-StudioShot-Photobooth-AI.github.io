@@ -1,0 +1,5 @@
+{
+  "name": "AI StudioShot: Activity Photos",
+  "description": "Upload a photo and select an activity style to generate a new, stylized image using AI. Create professional-looking photoshoots for various adventures like travel, sports, and more.",
+  "requestFramePermissions": []
+}
